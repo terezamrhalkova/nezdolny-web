@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S-Ops — Nezdolný</title>
+<meta name="description" content="S-Ops — nejnáročnější program klubu Nezdolný pro zkušené členy s komplexními taktickými dovednostmi.">
+<link rel="icon" href="nezdolny-logo-cervena.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="topnav"><div class="wrap">
+  <a class="brandmark" href="index.html#domu">
+    <img src="nezdolny-logo-cervena.svg" alt="Nezdolný — logo klubu">
+    <span>Nezdolný</span>
+  </a>
+  <button class="navtoggle" id="navToggle" aria-label="Otevřít menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="navmenu" id="navMenu">
+    <li><a href="index.html#domu">Domů</a></li>
+    <li><a href="index.html#o-klubu">O klubu</a></li>
+    <li class="has-dropdown" id="akceDropdown">
+      <a href="index.html#akce">Akce</a>
+      <!-- Tréninky a Kurzy plánujeme do budoucna — až budou mít podstránku, přidej sem <li><a href="treninky.html">Tréninky</a></li> apod. -->
+      <ul class="dropdown">
+        <li><a href="r-day.html">R-Day</a></li>
+        <li><a href="n-mission.html">N-Mission</a></li>
+        <li><a href="s-ops.html">S-Ops</a></li>
+      </ul>
+    </li>
+    <li><a href="index.html#galerie">Galerie</a></li>
+    <li><a href="index.html#kalendar">Kalendář akcí</a></li>
+    <li><a href="index.html#tym">Tým</a></li>
+    <li><a href="index.html#kontakt">Kontakt</a></li>
+  </ul>
+</div></nav>
+
+<header class="event-hero"><div class="wrap">
+  <a class="back-link" href="index.html#akce">← Zpět na Akce</a>
+  <div class="eyebrow">Akce · Pokročilá úroveň</div>
+  <h1>S-Ops</h1>
+  <p class="lead" style="margin-top:18px">Nejnáročnější program klubu pro zkušené členy. Komplexní taktické dovednosti, náročné scénáře a maximální důraz na odpovědné rozhodování v zátěži.</p>
+  <!-- TODO: nahraď za <img src="…" alt="…" class="photo-frame" style="border:0"> se skutečnou fotkou z akce -->
+  <div class="photo-frame">
+    <span>Fotka z S-Ops</span>
+    <small>Sem přijde fotka z akce — doplní se později</small>
+  </div>
+</div></header>
+
+<section id="terminy" style="border-bottom:0"><div class="wrap">
+  <div class="eyebrow">Termíny</div>
+  <h2>Termíny a <span class="bar">přihlášení</span></h2>
+  <p class="lead">Vyberte si termín a přihlaste se přes formulář. Kapacita je omezená.</p>
+  <div class="event-list">
+    <!-- TODO: nahraď příkladová data reálnými termíny a odkaz na Google Forms formulář pro S-Ops -->
+    <div class="event-row"><span class="date">19. 09. 2026</span><span class="name">S-Ops — pokročilý trénink</span><a href="#" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Přihlásit se</a></div>
+  </div>
+</div></section>
+
+<footer>
+  <div class="fbrand">Nezdolný</div>
+  <div>Klidně. Přesně. Vytrvale. · <span id="year"></span></div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+const navToggle = document.getElementById('navToggle');
+const navMenu = document.getElementById('navMenu');
+navToggle.addEventListener('click', () => {
+  const open = navMenu.classList.toggle('open');
+  navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+});
+
+const akceDropdown = document.getElementById('akceDropdown');
+akceDropdown.querySelector('a').addEventListener('click', (e) => {
+  if (window.innerWidth <= 900) {
+    e.preventDefault();
+    akceDropdown.classList.toggle('open');
+  }
+});
+</script>
+</body>
+</html>
