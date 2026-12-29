@@ -1,45 +1,8 @@
-<!DOCTYPE html>
-<html lang="cs">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nezdolný — Střelecký klub</title>
-<meta name="description" content="Nezdolný — střelecký klub postavený na důvěryhodnosti, komunitě a vzdělávání, připravenosti a odpovědnosti. Tréninky, kurzy, R-Day, N-Mission, S-Ops.">
-<link rel="icon" href="nezdolny-logo-cervena.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
-
-<nav class="topnav"><div class="wrap">
-  <a class="brandmark" href="#domu">
-    <img src="nezdolny-logo-cervena.svg" alt="Nezdolný — logo klubu">
-    <span>Nezdolný</span>
-  </a>
-  <button class="navtoggle" id="navToggle" aria-label="Otevřít menu" aria-expanded="false">
-    <span></span><span></span><span></span>
-  </button>
-  <ul class="navmenu" id="navMenu">
-    <li><a href="#domu">Domů</a></li>
-    <li><a href="#o-klubu">O klubu</a></li>
-    <li class="has-dropdown" id="akceDropdown">
-      <a href="#akce">Akce</a>
-      <!-- Tréninky a Kurzy plánujeme do budoucna — až budou mít podstránku, přidej sem <li><a href="treninky.html">Tréninky</a></li> apod. -->
-      <ul class="dropdown">
-        <li><a href="r-day.html">R-Day</a></li>
-        <li><a href="n-mission.html">N-Mission</a></li>
-        <li><a href="s-ops.html">S-Ops</a></li>
-      </ul>
-    </li>
-    <li><a href="#galerie">Galerie</a></li>
-    <li><a href="#kalendar">Kalendář akcí</a></li>
-    <li><a href="#tym">Tým</a></li>
-    <li><a href="#kontakt">Kontakt</a></li>
-  </ul>
-</div></nav>
-
+---
+layout: default
+titulek: Nezdolný — Střelecký klub
+popis: "Nezdolný — střelecký klub postavený na důvěryhodnosti, komunitě a vzdělávání, připravenosti a odpovědnosti. Tréninky, kurzy, R-Day, N-Mission, S-Ops."
+---
 <header class="hero" id="domu">
   <div class="wrap hero-top">
     <div class="eyebrow">Střelecký klub</div>
@@ -51,23 +14,10 @@
     <img class="hero-photo" src="hero-foto.jpg" alt="Člen klubu Nezdolný při tréninku přesné střelby v terénu">
   </div>
   <div class="wrap btnrow hero-cta">
-    <a href="#kalendar" class="btn btn-primary">Zobrazit akce a přihlásit se</a>
+    <a href="#akce" class="btn btn-primary">Zobrazit akce a přihlásit se</a>
     <a href="#o-klubu" class="btn btn-ghost">O klubu</a>
   </div>
 </header>
-
-<section id="kalendar"><div class="wrap">
-  <div class="eyebrow">Termíny</div>
-  <h2>Kalendář <span class="bar">akcí</span></h2>
-  <p class="lead">Přehled nejbližších termínů. Podrobnosti a přihlášení k jednotlivým akcím najdete níže v sekci Akce.</p>
-  <div class="cal-list">
-    <!-- TODO: nahraď příkladová data reálnými termíny. Až přibudou Tréninky/Kurzy, přidej řádky stejným vzorem. -->
-    <div class="cal-row"><span class="date">22. 08. 2026</span><span class="name">R-Day — podzimní scénář</span><span class="tag">R-Day</span></div>
-    <div class="cal-row"><span class="date">06. 09. 2026</span><span class="name">N-Mission</span><span class="tag">N-Mission</span></div>
-    <div class="cal-row"><span class="date">19. 09. 2026</span><span class="name">S-Ops — pokročilý trénink</span><span class="tag">S-Ops</span></div>
-  </div>
-  <p class="cal-note">Termíny se mohou měnit — aktuální stav sledujte v sekci Akce nebo na našich sociálních sítích.</p>
-</div></section>
 
 <section id="o-klubu"><div class="wrap">
   <div class="eyebrow">O nás</div>
@@ -113,46 +63,13 @@
 <section id="akce"><div class="wrap">
   <div class="eyebrow">Program</div>
   <h2><span class="bar">Akce</span></h2>
-  <p class="lead">Vyberte si akci a zjistěte víc — termíny, popis i přihlášení najdete na její stránce.</p>
+  <p class="lead">Přehled nejbližších termínů. Kliknutím na název otevřete podrobnosti, přihlásit se můžete rovnou tlačítkem u termínu.</p>
+  {% include kalendar.html %}
+  <p class="cal-note">Termíny se mohou měnit — aktuální stav sledujte zde nebo na našich sociálních sítích.</p>
 
-  <!-- Tréninky a Kurzy plánujeme do budoucna. Až budou mít vlastní podstránku, přidej sem dlaždici stejným vzorem
-       (zkopíruj jeden <a class="event-tile">…</a> blok, uprav text a href na novou podstránku, např. treninky.html). -->
-  <div class="event-tiles">
-    <a class="event-tile" href="r-day.html">
-      <div class="meta">Jednodenní akce</div>
-      <h3>R-Day</h3>
-      <p>Celodenní scénáře připravenosti a rozhodování pod tlakem.</p>
-      <span class="more">Zjistit více</span>
-    </a>
-    <a class="event-tile" href="n-mission.html">
-      <div class="meta">Týmová akce</div>
-      <h3>N-Mission</h3>
-      <p>Taktická mise prověřující souhru, komunikaci a rozhodování v týmu.</p>
-      <span class="more">Zjistit více</span>
-    </a>
-    <a class="event-tile" href="s-ops.html">
-      <div class="meta">Pokročilá úroveň</div>
-      <h3>S-Ops</h3>
-      <p>Nejnáročnější program klubu pro zkušené členy.</p>
-      <span class="more">Zjistit více</span>
-    </a>
-  </div>
-</div></section>
-
-<section id="galerie"><div class="wrap">
-  <div class="eyebrow">Z klubu</div>
-  <h2><span class="bar">Galerie</span></h2>
-  <p class="lead">Fotky z tréninků a akcí. Tahle sekce čeká na vaše fotky — místa níže jsou zástupná.</p>
-  <div class="gallery">
-    <div class="gitem"><span>Foto</span></div>
-    <div class="gitem"><span>Foto</span></div>
-    <div class="gitem"><span>Foto</span></div>
-    <div class="gitem"><span>Foto</span></div>
-    <div class="gitem"><span>Foto</span></div>
-    <div class="gitem"><span>Foto</span></div>
-    <div class="gitem"><span>Foto</span></div>
-    <div class="gitem"><span>Foto</span></div>
-  </div>
+  <h3 style="margin-top:56px">Druhy akcí</h3>
+  <p class="lead">Vyberte si druh akce a zjistěte víc — popis i termíny najdete na jeho stránce.</p>
+  {% include druhy.html %}
 </div></section>
 
 <section id="tym"><div class="wrap">
@@ -205,45 +122,10 @@
     </div>
     <div class="contact-card">
       <h3>Než napíšete</h3>
-      <p style="color:var(--stone);font-size:14.5px">Na konkrétní akci se hlaste přímo na její stránce přes tlačítko „Přihlásit se" u daného termínu — přihlášky jdou přes náš formulář a vyřídíte je tak nejrychleji.</p>
+      <p style="color:var(--stone);font-size:14.5px">Na konkrétní akci se hlaste přímo přes tlačítko „Přihlásit se" u daného termínu — přihlášky jdou přes náš formulář a vyřídíte je tak nejrychleji.</p>
       <div class="btnrow" style="margin-top:16px">
         <a href="#akce" class="btn btn-ghost btn-sm">Přejít na akce</a>
       </div>
     </div>
   </div>
 </div></section>
-
-<footer>
-  <div class="fbrand">Nezdolný</div>
-  <div>Klidně. Přesně. Vytrvale. · <span id="year"></span></div>
-</footer>
-
-<script>
-document.getElementById('year').textContent = new Date().getFullYear();
-
-const navToggle = document.getElementById('navToggle');
-const navMenu = document.getElementById('navMenu');
-navToggle.addEventListener('click', () => {
-  const open = navMenu.classList.toggle('open');
-  navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-});
-
-const akceDropdown = document.getElementById('akceDropdown');
-akceDropdown.querySelector('a').addEventListener('click', (e) => {
-  if (window.innerWidth <= 900) {
-    e.preventDefault();
-    akceDropdown.classList.toggle('open');
-  }
-});
-
-document.querySelectorAll('.navmenu a').forEach(a => {
-  a.addEventListener('click', () => {
-    if (window.innerWidth <= 900 && a.closest('.dropdown')) {
-      navMenu.classList.remove('open');
-      navToggle.setAttribute('aria-expanded', 'false');
-    }
-  });
-});
-</script>
-</body>
-</html>

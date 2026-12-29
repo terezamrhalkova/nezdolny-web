@@ -1,0 +1,90 @@
+{%- capture uvod %}{% unless page.name == "index.html" %}{{ page.root }}index.html{% endunless %}{% endcapture -%}
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{% if page.titulek %}{{ page.titulek }}{% else %}{{ page.nazev }} — Nezdolný{% endif %}</title>
+<meta name="description" content="{{ page.popis | default: page.nazev | escape }}">
+<link rel="icon" href="{{ page.root }}nezdolny-logo-cervena.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ page.root }}styles.css">
+</head>
+<body>
+
+<nav class="topnav"><div class="wrap">
+  <a class="brandmark" href="{{ uvod }}#domu">
+    <img src="{{ page.root }}nezdolny-logo-cervena.svg" alt="Nezdolný — logo klubu">
+    <span>Nezdolný</span>
+  </a>
+  <button class="navtoggle" id="navToggle" aria-label="Otevřít menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="navmenu" id="navMenu">
+    <li><a href="{{ uvod }}#domu">Domů</a></li>
+    <li class="has-dropdown" id="akceDropdown">
+      <a href="{{ uvod }}#akce">Akce</a>
+      <ul class="dropdown">
+        <li><a href="{{ uvod }}#akce">Kalendář akcí</a></li>
+        {%- assign druhy = site.druhy | sort: "poradi" %}
+        {%- for d in druhy %}
+        <li><a href="{{ page.root }}{{ d.slug }}.html">{{ d.nazev }}</a></li>
+        {%- endfor %}
+      </ul>
+    </li>
+    <li><a href="{{ uvod }}#tym">Tým</a></li>
+    <li><a href="{{ uvod }}#kontakt">Kontakt</a></li>
+  </ul>
+</div></nav>
+
+{{ content }}
+<footer>
+  <div class="fbrand">Nezdolný</div>
+  <div>Klidně. Přesně. Vytrvale. · <span id="year"></span></div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+const navToggle = document.getElementById('navToggle');
+const navMenu = document.getElementById('navMenu');
+navToggle.addEventListener('click', () => {
+  const open = navMenu.classList.toggle('open');
+  navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+});
+
+const akceDropdown = document.getElementById('akceDropdown');
+akceDropdown.querySelector('a').addEventListener('click', (e) => {
+  if (window.innerWidth <= 900) {
+    e.preventDefault();
+    akceDropdown.classList.toggle('open');
+  }
+});
+
+// po kliknutí na odkaz se mobilní menu zavře (samotné „Akce" jen rozbalí podnabídku)
+document.querySelectorAll('.navmenu a').forEach(a => {
+  a.addEventListener('click', () => {
+    if (window.innerWidth <= 900 && a.parentElement !== akceDropdown) {
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+});
+
+// proběhlé akce: den po konání zmizí z kalendářů a na kartě akce se vypne přihlášení
+const now = new Date();
+const today = [now.getFullYear(), String(now.getMonth() + 1).padStart(2, '0'), String(now.getDate()).padStart(2, '0')].join('-');
+document.querySelectorAll('[data-datum]').forEach(el => {
+  if (el.dataset.datum < today) el.remove();
+});
+document.querySelectorAll('[data-kalendar]').forEach(cal => {
+  if (!cal.querySelector('[data-datum]')) cal.querySelector('[data-prazdno]').hidden = false;
+});
+document.querySelectorAll('[data-prihlaska]').forEach(el => {
+  if (el.dataset.prihlaska < today) el.textContent = 'Tato akce už proběhla.';
+});
+</script>
+</body>
+</html>

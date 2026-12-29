@@ -1,0 +1,35 @@
+---
+layout: default
+---
+{%- assign d = site.druhy | where: "slug", page.druh | first -%}
+{%- assign text = content | strip -%}
+<header class="event-hero"><div class="wrap">
+  <a class="back-link" href="../index.html#akce">← Zpět na kalendář akcí</a>
+  <div class="eyebrow">Akce · {{ d.nazev }}</div>
+  <h1>{{ page.nazev }}</h1>
+  <div class="event-text">{% if text != "" %}{{ content }}{% else %}{{ d.content | markdownify }}{% endif %}</div>
+  {%- if page.foto %}
+  <img class="photo-frame" style="border:0;object-fit:cover" src="../{{ page.foto }}" alt="{{ page.nazev }}">
+  {%- endif %}
+  <div class="contact-card event-info">
+    <div class="line"><b>Datum</b><span>{{ page.datum | date: "%d. %m. %Y" }}</span></div>
+    {%- if page.cas %}
+    <div class="line"><b>Čas</b><span>{{ page.cas }}</span></div>
+    {%- endif %}
+    {%- if page.misto %}
+    <div class="line"><b>Místo</b><span>{{ page.misto }}</span></div>
+    {%- endif %}
+    {%- if page.cena %}
+    <div class="line"><b>Cena</b><span>{{ page.cena }}</span></div>
+    {%- endif %}
+    <div class="line"><b>Druh akce</b><a href="../{{ d.slug }}.html">{{ d.nazev }}</a></div>
+  </div>
+  <div class="btnrow" data-prihlaska="{{ page.datum | date: "%Y-%m-%d" }}">{% include prihlaska.html odkaz=page.prihlaska %}</div>
+</div></header>
+
+<section id="ostatni" style="border-bottom:0"><div class="wrap">
+  <div class="eyebrow">Program</div>
+  <h2>Druhy <span class="bar">akcí</span></h2>
+  <p class="lead">Podívejte se, jaké akce pořádáme.</p>
+  {% include druhy.html %}
+</div></section>

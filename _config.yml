@@ -1,0 +1,18 @@
+# Nastavení webu — běžně není potřeba měnit. Návod na úpravu akcí je v README.md.
+title: Nezdolný
+future: true          # nutné, aby se zveřejnily i akce s budoucím datem
+exclude: [README.md, nahled-pdf, nezdolny-brand-manual.html]
+
+collections:
+  akce:               # složka _akce — jeden soubor = jedna konkrétní akce
+    output: true
+    permalink: /akce/:name.html
+  druhy:              # složka _druhy — R-Day, N-Mission, S-Ops
+    output: true
+    permalink: /:name.html
+
+defaults:
+  - scope: { path: "", type: akce }
+    values: { layout: akce, root: "../" }
+  - scope: { path: "", type: druhy }
+    values: { layout: druh }

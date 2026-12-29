@@ -1,0 +1,14 @@
+{%- comment -%} Dlaždice druhů akcí. Parametr krome="r-day" daný druh vynechá. {%- endcomment -%}
+{%- assign druhy = site.druhy | sort: "poradi" -%}
+<div class="event-tiles{% if include.krome %} event-tiles-2{% endif %}">
+  {%- for d in druhy %}
+  {%- if d.slug != include.krome %}
+  <a class="event-tile" href="{{ page.root }}{{ d.slug }}.html">
+    <div class="meta">{{ d.dlazdice_nadpis }}</div>
+    <h3>{{ d.nazev }}</h3>
+    <p>{{ d.dlazdice_text }}</p>
+    <span class="more">Zjistit více</span>
+  </a>
+  {%- endif %}
+  {%- endfor %}
+</div>

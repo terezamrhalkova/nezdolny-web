@@ -2,3 +2,5 @@
 .DS_Store
 nahled-pdf/
 nezdolny-brand-manual.html
+_site/
+.jekyll-cache/

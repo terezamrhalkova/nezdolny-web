@@ -1,0 +1,31 @@
+---
+layout: default
+---
+<header class="event-hero"><div class="wrap">
+  <a class="back-link" href="index.html#akce">← Zpět na Akce</a>
+  <div class="eyebrow">Akce · {{ page.stitek }}</div>
+  <h1>{{ page.nazev }}</h1>
+  <div class="event-text">{{ content }}</div>
+  {%- if page.foto %}
+  <img class="photo-frame" style="border:0;object-fit:cover" src="{{ page.foto }}" alt="{{ page.nazev }}">
+  {%- else %}
+  <div class="photo-frame">
+    <span>Fotka z {{ page.nazev }}</span>
+    <small>Sem přijde fotka z akce — doplní se později</small>
+  </div>
+  {%- endif %}
+</div></header>
+
+<section id="terminy"><div class="wrap">
+  <div class="eyebrow">Termíny</div>
+  <h2>Termíny a <span class="bar">přihlášení</span></h2>
+  <p class="lead">Vyberte si termín a přihlaste se přes formulář.{% if page.poznamka %} {{ page.poznamka }}{% endif %}</p>
+  {% include kalendar.html druh=page.slug %}
+</div></section>
+
+<section id="ostatni" style="border-bottom:0"><div class="wrap">
+  <div class="eyebrow">Program</div>
+  <h2>Ostatní <span class="bar">akce</span></h2>
+  <p class="lead">Podívejte se i na další druhy akcí, které pořádáme.</p>
+  {% include druhy.html krome=page.slug %}
+</div></section>

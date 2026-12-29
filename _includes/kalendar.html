@@ -1,0 +1,21 @@
+{%- comment -%}
+Kalendář akcí. Bez parametru vypíše všechny akce, s parametrem druh="r-day" jen akce daného druhu.
+Data se berou ze složky _akce.
+{%- endcomment -%}
+{%- assign vsechny = site.akce | sort: "datum" -%}
+<div class="cal-list" data-kalendar>
+  {%- for a in vsechny %}
+  {%- if include.druh == nil or include.druh == a.druh %}
+  {%- assign d = site.druhy | where: "slug", a.druh | first %}
+  <div class="cal-row{% if include.druh %} cal-row-druh{% endif %}" data-datum="{{ a.datum | date: "%Y-%m-%d" }}">
+    <span class="date">{{ a.datum | date: "%d. %m. %Y" }}</span>
+    <a class="name" href="{{ page.root }}akce/{{ a.path | split: "/" | last | replace: ".md", ".html" }}">{{ a.nazev }}</a>
+    {%- unless include.druh %}
+    <span class="tag">{{ d.nazev }}</span>
+    {%- endunless %}
+    {% include prihlaska.html odkaz=a.prihlaska %}
+  </div>
+  {%- endif %}
+  {%- endfor %}
+  <div class="cal-empty" data-prazdno hidden>Nové termíny právě připravujeme.</div>
+</div>
