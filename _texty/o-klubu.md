@@ -4,16 +4,16 @@ Střelecký spolek Nezdolný je nezávislé a apolitické sdružení, které pro
 
 Naším hlavním posláním je vytvářet komunitu odpovědných střelců, podporovat rozvoj střeleckých dovedností, organizovat střelecké akce a klubové aktivity. 
 
-Naše aktivity stojí na organizování veřejných dynamických střeleckých akcí z pušky a pistole s taktickým námětem. Účastnit se akce může kdokoliv a není podmíněna členstvím v klubu. Cesta ke členství je zdánlivě jednoduchá. Nevybíráme žádné členské příspěvky a členství v klubu není jakkoliv nárokovatelné. Pokud se chceš stát členem, stačí chodit na naše akce, začít pomáhat s organizací a postupně zapadnout do party. Jedná se o zcela dobrovolný přirozený proces pro všechny strany.
+Naše aktivity stojí na organizování veřejných dynamických střeleckých akcí z pušky a pistole s taktickým námětem. Organizujeme zejména dynamické střelecké akce (puška, pistole) s taktickým námětem. Stavíme komplexní stage, které odpovídají požadavkům na co nejreálnější trénink obranné/bojové střelby. Proto je nestavíme jako závod na čas a zásahy. Postavíme vám hřiště a příběh! Jak jej vyřešíte je na vás bez tlaku na pořadí ve startovní listině.
 
 
-## Pro koho je klub
+## Členství
 
-- Nováčky, kteří chtějí začít bezpečně a od základů
-- Zkušené střelce, kteří chtějí prohlubovat taktické dovednosti
-- Zájemce o obrannou střelbu a přípravu na krizové situace
-- Každého, kdo hledá komunitu s respektem k bezpečnosti
-
+- Nevybíráme žádné členské příspěvky, členství v klubu je zcela bezplatné
+- Cesta ke členství začíná pravidelnou účastí na našich klubových akcích.
+- Postupně se zapojíš do činnosti klubu a začneš pomáhat s organizací akcí.
+- Členství je přirozený a dobrovolný proces založený na vzájemném poznání a důvěře, nikoli nároková záležitost.
+  
 ## Co děláme?
 
 
