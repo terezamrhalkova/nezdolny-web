@@ -41,8 +41,7 @@ img{max-width:100%;display:block}
 .topnav{position:sticky;top:0;z-index:50;background:rgba(138,114,72,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--coyote-line);height:var(--nav-h)}
 .topnav .wrap{display:flex;align-items:center;gap:28px;height:100%}
 .brandmark{display:flex;align-items:center;gap:10px;text-decoration:none;flex:none}
-.brandmark img{height:40px;width:auto}
-.brandmark span{font-family:var(--font-head);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:19px;color:var(--cream)}
+.brandmark img{height:48px;width:auto}
 .navmenu{display:flex;align-items:center;gap:4px;margin-left:auto}
 .navmenu>li{list-style:none;position:relative}
 .navmenu>li>a{display:block;font-family:var(--font-body);font-weight:500;font-size:14.5px;color:var(--cream);text-decoration:none;padding:10px 16px;border-radius:100px;transition:.15s}
