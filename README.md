@@ -34,7 +34,7 @@ Sem napište popis akce. Odstavce oddělte prázdným řádkem.
 | `datum` | Vždy ve tvaru `RRRR-MM-DD`, například `2027-03-20` |
 | `cas`, `misto`, `cena` | Nepovinné, prázdný řádek se na webu nezobrazí |
 | `prihlaska` | Odkaz na přihlašovací formulář. Když je prázdný, místo tlačítka se ukáže „Přihlášky brzy“ |
-| `foto` | Nepovinné, název obrázku nahraného do hlavní složky, například `r-day-jaro.jpg` |
+| `foto` | Nepovinné, název nahrané fotky, například `r-day-jaro.jpg` ([postup](#přidat-fotku)) |
 
 Když popis pod druhým `---` nevyplníte, na kartě se ukáže obecný popis druhu akce.
 
@@ -49,6 +49,29 @@ Proběhlé akce mazat nemusíte. Den po konání zmizí z kalendářů samy a je
 Soubory [`_druhy/r-day.md`](_druhy/r-day.md), [`_druhy/n-mission.md`](_druhy/n-mission.md) a [`_druhy/s-ops.md`](_druhy/s-ops.md). Text pod druhým `---` je popis na stránce, `dlazdice_text` je krátký text na dlaždici.
 
 Nový druh (například Tréninky) přidáte zkopírováním jednoho z těchto souborů pod novým názvem, třeba `treninky.md`. Do menu i mezi dlaždice se doplní sám a u akcí pak použijete `druh: treninky`.
+
+## Přidat fotku
+
+Nahráním se fotka jen uloží na GitHub. Aby se na webu ukázala, je potřeba ještě napsat její název tam, kde má být.
+
+1. Fotku pojmenujte bez diakritiky a mezer, například `r-day-jaro.jpg`.
+2. Na hlavní stránce repozitáře dejte **Add file** → **Upload files**, přetáhněte fotku a potvrďte **Commit changes**.
+3. Otevřete soubor podle tabulky, klikněte na tužku, doplňte název fotky a dejte **Commit changes**.
+
+| Kde má fotka být | Co upravit |
+|---|---|
+| Karta konkrétní akce | Soubor akce ve složce [`_akce`](_akce), řádek `foto: r-day-jaro.jpg` |
+| Stránka druhu akce | Soubor ve složce [`_druhy`](_druhy), řádek `foto: r-day.jpg` |
+| Tým | V [`index.html`](index.html) u daného člena přepište `<span>Foto</span>` na `<img src="jana.jpg" alt="Jana Nováková">` |
+| Velká fotka na úvodní stránce | Nic nepřepisujte, jen nahrajte novou fotku pod stejným názvem `hero-foto.jpg` |
+
+Na co si dát pozor:
+
+- **Název musí sedět přesně**, včetně velkých písmen a přípony. `Foto.JPG` a `foto.jpg` jsou dva různé soubory.
+- **Formát JPG nebo PNG.** Fotky z iPhonu ve formátu HEIC nejdřív převeďte na JPG.
+- **Velikost:** stačí šířka kolem 1600 px a ideálně do 500 kB.
+- **Ořez:** fotky u akcí se na počítači ořezávají na široký pruh. Nejlépe vyjde snímek na šířku s hlavním motivem uprostřed.
+- **Soukromí:** repozitář je veřejný, fotku tedy uvidí kdokoli hned po nahrání.
 
 ## Ostatní texty
 
