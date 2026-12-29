@@ -13,11 +13,19 @@ popis: "Nezdolný — střelecký klub postavený na důvěryhodnosti, komunitě
   <div class="wrap">
     <img class="hero-photo" src="hero-foto.jpg" alt="Člen klubu Nezdolný při tréninku přesné střelby v terénu">
   </div>
-  <div class="wrap btnrow hero-cta">
-    <a href="#akce" class="btn btn-primary">Zobrazit akce a přihlásit se</a>
-    <a href="#o-klubu" class="btn btn-ghost">O klubu</a>
-  </div>
 </header>
+
+<section id="akce"><div class="wrap">
+  <div class="eyebrow">Program</div>
+  <h2><span class="bar">Akce</span></h2>
+  <p class="lead">Přehled nejbližších termínů. Kliknutím na název otevřete podrobnosti, přihlásit se můžete rovnou tlačítkem u termínu.</p>
+  {% include kalendar.html %}
+  <p class="cal-note">Termíny se mohou měnit — aktuální stav sledujte zde nebo na našich sociálních sítích.</p>
+
+  <h3 style="margin-top:56px">Druhy akcí</h3>
+  <p class="lead">Vyberte si druh akce a zjistěte víc — popis i termíny najdete na jeho stránce.</p>
+  {% include druhy.html %}
+</div></section>
 
 <section id="o-klubu"><div class="wrap">
   <div class="eyebrow">O nás</div>
@@ -58,18 +66,6 @@ popis: "Nezdolný — střelecký klub postavený na důvěryhodnosti, komunitě
       <p>Trénujeme dovednosti, které mají smysl v reálném životě — obrannou střelbu, taktické rozhodování a klid v krizové situaci. S každou dovedností roste i odpovědnost, se kterou s ní zacházíme.</p>
     </div>
   </div>
-</div></section>
-
-<section id="akce"><div class="wrap">
-  <div class="eyebrow">Program</div>
-  <h2><span class="bar">Akce</span></h2>
-  <p class="lead">Přehled nejbližších termínů. Kliknutím na název otevřete podrobnosti, přihlásit se můžete rovnou tlačítkem u termínu.</p>
-  {% include kalendar.html %}
-  <p class="cal-note">Termíny se mohou měnit — aktuální stav sledujte zde nebo na našich sociálních sítích.</p>
-
-  <h3 style="margin-top:56px">Druhy akcí</h3>
-  <p class="lead">Vyberte si druh akce a zjistěte víc — popis i termíny najdete na jeho stránce.</p>
-  {% include druhy.html %}
 </div></section>
 
 <section id="tym"><div class="wrap">
