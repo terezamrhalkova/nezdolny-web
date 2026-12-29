@@ -87,8 +87,9 @@ img{max-width:100%;display:block}
 .pillar h3{margin:0 0 10px}
 .pillar p{color:var(--stone);font-size:15px;max-width:none}
 .pillar p+p{margin-top:10px}
-.about-text p{color:var(--muted)}
+.about-text p{color:var(--muted);max-width:none;text-align:justify}
 .about-text p+p{margin-top:16px}
+.about-text strong{color:var(--ink)}
 
 /* O KLUBU */
 .about-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:start;margin-top:8px}
@@ -171,6 +172,7 @@ footer .fbrand{font-family:var(--font-head);text-transform:uppercase;letter-spac
   .photo-frame{aspect-ratio:4/3;margin:28px 0}
   .pillars{grid-template-columns:1fr}
   .about-grid{grid-template-columns:1fr}
+  .about-text p{text-align:left} /* na úzkém displeji by zarovnání do bloku dělalo velké mezery */
   .event-tiles,.event-tiles-2{grid-template-columns:1fr}
   .team-grid{grid-template-columns:1fr}
   .cal-row,.cal-row-druh{grid-template-columns:1fr;gap:6px}
