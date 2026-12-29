@@ -13,6 +13,7 @@ Každá akce je jeden krátký soubor ve složce [`_akce`](_akce). Kalendář na
 nazev: "R-Day — jarní scénář"
 druh: r-day
 datum: 2027-03-20
+datum_do:
 cas: "9:00–17:00"
 misto: "Střelnice, město"
 cena: "1 500 Kč"
@@ -31,7 +32,8 @@ Sem napište popis akce. Odstavce oddělte prázdným řádkem.
 |---|---|
 | `nazev` | Název akce, nejlépe v uvozovkách |
 | `druh` | Přesně `r-day`, `n-mission` nebo `s-ops` |
-| `datum` | Vždy ve tvaru `RRRR-MM-DD`, například `2027-03-20` |
+| `datum` | Vždy ve tvaru `RRRR-MM-DD`, například `2027-03-20`. U vícedenní akce je to první den |
+| `datum_do` | Jen u vícedenní akce: poslední den ve stejném tvaru, například `2027-03-22`. U jednodenní nechte prázdné |
 | `cas`, `misto`, `cena` | Nepovinné, prázdný řádek se na webu nezobrazí |
 | `prihlaska` | Odkaz na přihlašovací formulář. Když je prázdný, místo tlačítka se ukáže „Přihlášky brzy“ |
 | `foto` | Nepovinné, název nahrané fotky, například `r-day-jaro.jpg` ([postup](#přidat-fotku)) |
@@ -42,7 +44,7 @@ Když popis pod druhým `---` nevyplníte, na kartě se ukáže obecný popis dr
 
 Otevřete soubor akce ve složce `_akce`, klikněte na tužku, upravte a dejte **Commit changes**. Smazání: nabídka **⋯** → **Delete file**.
 
-Proběhlé akce mazat nemusíte. Den po konání zmizí z kalendářů samy a jejich karta zůstane dostupná přes přímý odkaz.
+Proběhlé akce mazat nemusíte. Den po konání (u vícedenních po posledním dni) zmizí z kalendářů samy a jejich karta zůstane dostupná přes přímý odkaz.
 
 ## Upravit obecné informace o druhu akce
 

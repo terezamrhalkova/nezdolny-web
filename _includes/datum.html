@@ -1,0 +1,15 @@
+{%- comment -%}
+Vypíše datum akce. Vícedenní akce (vyplněné datum_do) zkrátí: 21.–23. 05. 2027 nebo 30. 04. – 02. 05. 2027.
+{%- endcomment -%}
+{%- assign od = include.od | date: "%Y-%m-%d" -%}
+{%- assign do = include.do | default: include.od | date: "%Y-%m-%d" -%}
+{%- assign od_mesic = include.od | date: "%Y-%m" -%}
+{%- assign do_mesic = do | date: "%Y-%m" -%}
+{%- assign od_rok = include.od | date: "%Y" -%}
+{%- assign do_rok = do | date: "%Y" -%}
+{%- if od == do -%}
+{%- elsif od_mesic == do_mesic -%}{{ include.od | date: "%d." }}–
+{%- elsif od_rok == do_rok -%}{{ include.od | date: "%d. %m." }} –{{ " " }}
+{%- else -%}{{ include.od | date: "%d. %m. %Y" }} –{{ " " }}
+{%- endif -%}
+{{ do | date: "%d. %m. %Y" }}

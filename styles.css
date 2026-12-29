@@ -136,8 +136,8 @@ img{max-width:100%;display:block}
 
 /* KALENDAR */
 .cal-list{margin-top:8px;border:1px solid var(--border-card);border-radius:var(--radius-lg);overflow:hidden;background:var(--card)}
-.cal-row{display:grid;grid-template-columns:150px 1fr 100px 140px;gap:18px;align-items:center;padding:18px 22px;border-bottom:1px solid var(--border-card)}
-.cal-row-druh{grid-template-columns:150px 1fr 140px}
+.cal-row{display:grid;grid-template-columns:190px 1fr 100px 140px;gap:18px;align-items:center;padding:18px 22px;border-bottom:1px solid var(--border-card)}
+.cal-row-druh{grid-template-columns:190px 1fr 140px}
 .cal-row .btn,.cal-row .cal-soon{justify-self:end}
 .cal-row .date{font-family:var(--font-mono);font-size:14px;color:var(--red-deep);font-weight:500}
 .cal-row .name{font-family:var(--font-head);text-transform:uppercase;letter-spacing:.02em;font-size:15px;color:var(--ink);text-decoration:underline;text-decoration-color:var(--border-card);text-underline-offset:5px}
