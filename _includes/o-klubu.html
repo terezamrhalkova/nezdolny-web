@@ -1,6 +1,6 @@
 {%- comment -%}
   Poskládá sekci O klubu z textu v _texty/o-klubu.md:
-  text před prvním ## = úvod, ## se seznamem hned za ním = rámeček vpravo, ## s nadpisy ### = pilíře.
+  text před prvním ## = úvod, ## se seznamem hned za ním = rámeček vpravo, ## s nadpisy ### = kartičky vedle sebe.
 {%- endcomment -%}
 {%- assign casti = include.text | markdownify | split: '<h2' -%}
 {%- assign dalsi = 1 -%}
@@ -19,13 +19,12 @@
   {%- assign dil = cast | split: '</h2>' -%}
   {%- assign pilire = dil[1] | split: '<h3' %}
   <h3 style="margin-top:56px">{{ dil[0] | prepend: '<h2' | strip_html }}</h3>
-  {{ pilire[0] | replace_first: '<p>', '<p class="lead">' }}
+  <div class="about-text">{{ pilire[0] | replace_first: '<p>', '<p class="lead">' }}</div>
   {%- if pilire.size > 1 %}
   <div class="pillars">
     {%- for pilir in pilire offset: 1 %}
     {%- assign p = pilir | split: '</h3>' %}
     <div class="pillar">
-      <div class="num">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</div>
       <h3>{{ p[0] | prepend: '<h3' | strip_html }}</h3>
       {{ p[1] }}
     </div>

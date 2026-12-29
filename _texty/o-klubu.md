@@ -21,7 +21,7 @@ Pořádáme klubové střelecké akce, tréninky a další aktivity pro střelec
 
 ### Rozvíjíme praktické střelecké schopnosti
 
-Podporujeme bezpečné, odpovědné a profesionální zacházení se zbraněmi, rozvoj techniky, přesnosti a praktických dovedností prostřednictvím stavěním komplexních střeleckých situací s taktickým námětem.
+Podporujeme bezpečné, odpovědné a profesionální zacházení se zbraněmi, rozvoj techniky, přesnosti a praktických dovedností prostřednictvím stavění komplexních střeleckých situací s taktickým námětem.
 
 
 
@@ -31,7 +31,7 @@ Zasazujeme se o ochranu práv legálních majitelů palných zbraní, jejich sdr
 
 ## Na čem stavíme?
 
-Střelbu vnímáme především jako koníček a cestu k osobnímu rozvoji, kdy dpovědné zvládnutí střeleckých dovedností může v krajních situacích sehrát důležitou roli při ochraně života, zdraví, majetku nebo státu, vždy v souladu s platnými zákony a příslušnými organizačními strukturami.
+Střelbu vnímáme především jako koníček a cestu k osobnímu rozvoji, kdy odpovědné zvládnutí střeleckých dovedností může v krajních situacích sehrát důležitou roli při ochraně života, zdraví, majetku nebo státu, vždy v souladu s platnými zákony a příslušnými organizačními strukturami.
 
 Naše hranice jsou jasné: odmítáme jakoukoliv ideologii, hnutí či snahu prosazovat vlastní cíle násilím, nenávistí nebo mimo rámec demokratických principů a právního státu. Takové postoje nemají v našem spolku místo.
 

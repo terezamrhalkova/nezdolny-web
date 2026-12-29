@@ -18,13 +18,13 @@
 |---|---|
 | Text úplně nahoře | Úvod, první odstavec je větším písmem |
 | `## Pro koho je klub` a řádky s `- ` | Rámeček se seznamem vpravo |
-| `## Tři pilíře Nezdolného` | Nadpis a text nad pilíři |
-| `### Důvěryhodnost` a text pod ním | Jeden pilíř, číslo se doplní samo |
+| Další nadpisy `## `, například `## Co děláme?` | Nadpis a text pod ním |
+| Nadpis `### ` a text pod ním | Jedna kartička, kartičky se řadí vedle sebe |
 
 - **Nadpisy** můžete přepsat, jen nechte na začátku řádku `## ` nebo `### ` i s mezerou.
 - **Nový odstavec** oddělte prázdným řádkem.
 - **Další bod seznamu** napište na nový řádek a začněte ho `- `.
-- **Další pilíř** přidáte novým nadpisem `### ` a textem pod ním, odeberete ho smazáním obojího.
+- **Další kartičku** přidáte novým nadpisem `### ` a textem pod ním, odeberete ho smazáním obojího.
 - **Tučné písmo** je `**text**`, **odkaz** je `[text](https://adresa.cz)`.
 
 ## Akce
