@@ -15,7 +15,6 @@ Naše aktivity stojí na organizování veřejných dynamických střeleckých a
 
 ## Co děláme?
 
-Jsme apolitický spolek. Nezastáváme žádnou politickou ani ideologickou orientaci.
 
 ### Sdružujeme střelce a organizujeme střelecké akce
 
