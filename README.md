@@ -75,9 +75,34 @@ Na co si dát pozor:
 - **Ořez:** fotky u akcí se na počítači ořezávají na široký pruh. Nejlépe vyjde snímek na šířku s hlavním motivem uprostřed.
 - **Soukromí:** repozitář je veřejný, fotku tedy uvidí kdokoli hned po nahrání.
 
+## Přidat člena do sekce Tým
+
+Členové týmu jsou v souboru [`index.html`](index.html). Každý člen je jeden blok, který začíná `<div class="team-card">`.
+
+1. Pokud máte fotku, nejdřív ji nahrajte ([postup](#přidat-fotku)). Nejlépe vyjde čtvercová s obličejem uprostřed, na webu se ořízne do kruhu.
+2. Otevřete [`index.html`](index.html), klikněte na tužku a najděte `id="tym"` (Ctrl + F, na Macu Cmd + F).
+3. **První tři členové:** v připravených blocích jen přepište `Jméno Příjmení` a `Role v klubu`.
+4. **Další člen:** zkopírujte celý tento blok a vložte ho hned za poslední blok člena, tedy před `</div>`, za kterým následuje `</div></section>`:
+
+```html
+    <div class="team-card">
+      <div class="team-photo"><img src="jana.jpg" alt="Jana Nováková"></div>
+      <div class="team-info">
+        <div class="name">Jana Nováková</div>
+        <div class="role">Instruktorka</div>
+      </div>
+    </div>
+```
+
+5. Přepište název fotky, jméno (je tam dvakrát) a roli a dejte **Commit changes**.
+
+Když fotku nemáte, použijte místo `<img …>` text `<span>Foto</span>` a na webu bude prázdný kroužek. Člena odeberete smazáním celého jeho bloku. Pořadí na webu odpovídá pořadí bloků v souboru.
+
+Jméno a fotku zveřejňujte jen se souhlasem dané osoby.
+
 ## Ostatní texty
 
-O klubu, Tým a Kontakt jsou v souboru [`index.html`](index.html).
+O klubu a Kontakt jsou v souboru [`index.html`](index.html).
 
 ## Když se změna neprojeví
 
