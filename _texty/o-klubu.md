@@ -35,7 +35,7 @@ Zasazujeme se o ochranu práv legálních majitelů palných zbraní, jejich sdr
 
 Střelbu vnímáme především jako koníček a cestu k osobnímu rozvoji, kdy odpovědné zvládnutí střeleckých dovedností může v krajních situacích sehrát důležitou roli při ochraně života, zdraví, majetku nebo státu, vždy v souladu s platnými zákony a příslušnými organizačními strukturami.
 
-### Naše hranice jsou jasné: odmítáme jakoukoliv ideologii, hnutí či snahu prosazovat vlastní cíle násilím, nenávistí nebo mimo rámec demokratických principů a právního státu. Takové postoje nemají v našem spolku místo.
+## Naše hranice jsou jasné: odmítáme jakoukoliv ideologii, hnutí či snahu prosazovat vlastní cíle násilím, nenávistí nebo mimo rámec demokratických principů a právního státu. Takové postoje nemají v našem spolku místo.
 
 Naším východiskem je respekt k platnému právnímu řádu České republiky a ochrana práv legálních držitelů zbraní (legislativní rámec zavedený v roce 2017).
 
