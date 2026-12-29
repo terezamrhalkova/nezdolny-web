@@ -1,5 +1,6 @@
 ---
 nazev: R-Day
+podnadpis: "Komplexní střelecké stage (Pu, Pcc a Pi)"
 poradi: 1
 stitek: Jednodenní
 dlazdice_nadpis: Jednodenní akce

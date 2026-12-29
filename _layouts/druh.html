@@ -5,6 +5,9 @@ layout: default
   <a class="back-link" href="index.html#akce">← Zpět na Akce</a>
   <div class="eyebrow">Akce · {{ page.stitek }}</div>
   <h1>{{ page.nazev }}</h1>
+  {%- if page.podnadpis %}
+  <div class="podnadpis">{{ page.podnadpis }}</div>
+  {%- endif %}
   <div class="event-text">{{ content }}</div>
   {%- if page.foto %}
   <img class="photo-frame" style="border:0;object-fit:cover" src="{{ page.foto }}" alt="{{ page.nazev }}">

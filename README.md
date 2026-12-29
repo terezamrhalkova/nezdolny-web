@@ -77,7 +77,7 @@ Proběhlé akce mazat nemusíte. Den po konání (u vícedenních po posledním 
 
 ## Upravit obecné informace o druhu akce
 
-Soubory [`_druhy/r-day.md`](_druhy/r-day.md), [`_druhy/n-mission.md`](_druhy/n-mission.md) a [`_druhy/s-ops.md`](_druhy/s-ops.md). Text pod druhým `---` je popis na stránce, `dlazdice_text` je krátký text na dlaždici.
+Soubory [`_druhy/r-day.md`](_druhy/r-day.md), [`_druhy/n-mission.md`](_druhy/n-mission.md) a [`_druhy/s-ops.md`](_druhy/s-ops.md). Text pod druhým `---` je popis na stránce, `dlazdice_text` je krátký text na dlaždici, `podnadpis` se ukáže pod názvem na dlaždici i na stránce (nepovinný).
 
 Nový druh (například Tréninky) přidáte zkopírováním jednoho z těchto souborů pod novým názvem, třeba `treninky.md`. Do menu i mezi dlaždice se doplní sám a u akcí pak použijete `druh: treninky`.
 

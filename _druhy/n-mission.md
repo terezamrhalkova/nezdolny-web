@@ -1,5 +1,6 @@
 ---
 nazev: N-Mission
+podnadpis:
 poradi: 2
 stitek: Týmová
 dlazdice_nadpis: Týmová akce

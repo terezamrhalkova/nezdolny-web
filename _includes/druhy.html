@@ -6,6 +6,9 @@
   <a class="event-tile" href="{{ page.root }}{{ d.slug }}.html">
     <div class="meta">{{ d.dlazdice_nadpis }}</div>
     <h3>{{ d.nazev }}</h3>
+    {%- if d.podnadpis %}
+    <div class="podnadpis">{{ d.podnadpis }}</div>
+    {%- endif %}
     <p>{{ d.dlazdice_text }}</p>
     <span class="more">Zjistit více</span>
   </a>

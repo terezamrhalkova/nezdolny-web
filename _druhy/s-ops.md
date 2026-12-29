@@ -1,5 +1,6 @@
 ---
 nazev: S-Ops
+podnadpis:
 poradi: 3
 stitek: Pokročilá úroveň
 dlazdice_nadpis: Pokročilá úroveň
