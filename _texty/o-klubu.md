@@ -1,8 +1,8 @@
-Nezdolný je civilní střelecký klub pro lidi, kteří chtějí růst — bezpečně, systematicky a s respektem k řemeslu.
+Střelecký spolek Nezdolný je nezávislé a apolitické sdružení, které propojuje příznivce dynamické a obranné střelby.
 
-Nesdružujeme se kolem zbraní, ale kolem dovedností, které jsou potřeba: klid pod tlakem, přesné rozhodování a odpovědnost za vlastní jednání. Tréninky vedou zkušení instruktoři a stavíme je tak, aby na sebe navazovaly — od základů bezpečné manipulace až po pokročilou taktiku a scénáře připravenosti.
+Naším hlavním posláním je vytvářet komunitu odpovědných střelců, podporovat rozvoj střeleckých dovedností, organizovat střelecké akce a klubové aktivity. 
 
-Ať už jste nováček, nebo máte za sebou roky zkušeností, u nás najdete jasnou strukturu, otevřenou komunitu a prostor k tomu se posouvat vlastním tempem — bez zbytečného tlaku a bez militantního tónu.
+Střelbu vnímáme především jako koníček a cestu k osobnímu rozvoji, kdy dpovědné zvládnutí střeleckých dovedností může v krajních situacích sehrát důležitou roli při ochraně života, zdraví, majetku nebo státu, vždy v souladu s platnými zákony a příslušnými organizačními strukturami.
 
 ## Pro koho je klub
 
@@ -11,18 +11,22 @@ Ať už jste nováček, nebo máte za sebou roky zkušeností, u nás najdete ja
 - Zájemce o obrannou střelbu a přípravu na krizové situace
 - Každého, kdo hledá komunitu s respektem k bezpečnosti
 
-## Tři pilíře Nezdolného
+## Co děláme?
 
-Vše, co v klubu děláme, stojí na třech pilířích. Určují, jak trénujeme, jak se k sobě chováme i jak přistupujeme k odpovědnosti za zbraň.
+Jsme apolitický spolek. Nezastáváme žádnou politickou ani ideologickou orientaci.
 
-### Důvěryhodnost
+### Sdružujeme střelce
 
-Bezpečnost a transparentnost nejsou fráze, ale základ každého tréninku. Pracujeme s certifikovanými instruktory, jasnými pravidly a otevřenou komunikací — abyste nám mohli věřit stejně, jako my věříme vám.
+pořádáme klubové střelecké akce, tréninky a další aktivity pro střeleckou veřejnost a členy klubu. Zaměřujeme se zejména na obrannou (taktickou, bojovou, dynamickou etc.) střelbu z pušky a pistole.
 
-### Komunita a vzdělávání
+### Rozvíjíme schopnosti
 
-Rosteme společně. Sdílíme zkušenosti mezi pokročilými střelci i úplnými začátečníky — dobrá dovednost vzniká z dobrého vedení a vzájemné podpory, ne z rivality.
+Podporujeme bezpečné, odpovědné a profesionální zacházení se zbraněmi, rozvoj techniky, přesnosti a praktických dovedností prostřednictvím stavěním komplexních střeleckých situací s taktickým námětem.
 
-### Připravenost a odpovědnost
 
-Trénujeme dovednosti, které mají smysl v reálném životě — obrannou střelbu, taktické rozhodování a klid v krizové situaci. S každou dovedností roste i odpovědnost, se kterou s ní zacházíme.
+
+### Hájíme práva
+
+Zasazujeme se o ochranu práv legálních majitelů palných zbraní, jejich sdružování a vytváření podmínek pro zachování a další rozvoj jejich oprávněných práv v mezích platné legislativy.
+
+
