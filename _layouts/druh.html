@@ -17,14 +17,12 @@ layout: default
 </div></header>
 
 <section id="terminy"><div class="wrap">
-  <div class="eyebrow">Termíny</div>
   <h2>Termíny a <span class="bar">přihlášení</span></h2>
   <p class="lead">Vyberte si termín a přihlaste se přes formulář.{% if page.poznamka %} {{ page.poznamka }}{% endif %}</p>
   {% include kalendar.html druh=page.slug %}
 </div></section>
 
 <section id="ostatni" style="border-bottom:0"><div class="wrap">
-  <div class="eyebrow">Program</div>
   <h2>Ostatní <span class="bar">akce</span></h2>
   <p class="lead">Podívejte se i na další druhy akcí, které pořádáme.</p>
   {% include druhy.html krome=page.slug %}
