@@ -1,10 +1,5 @@
 
-
-Střelecký spolek Nezdolný je nezávislé a apolitické sdružení, které propojuje příznivce dynamické a obranné střelby.
-
-Naším hlavním posláním je vytvářet komunitu odpovědných střelců, podporovat rozvoj střeleckých dovedností, organizovat střelecké akce a klubové aktivity. 
-
-Naše aktivity stojí na organizování veřejných dynamických střeleckých akcí z pušky a pistole s taktickým námětem. Organizujeme zejména dynamické střelecké akce (puška, pistole) s taktickým námětem. Stavíme komplexní stage, které odpovídají požadavkům na co nejreálnější trénink obranné/bojové střelby. Proto je nestavíme jako závod na čas a zásahy. Postavíme vám hřiště a příběh! Jak jej vyřešíte je na vás bez tlaku na pořadí ve startovní listině.
+Organizujeme zejména dynamické střelecké akce (puška, pistole) s taktickým námětem. Stavíme komplexní stage, které odpovídají požadavkům na co nejreálnější trénink obranné/bojové střelby. Proto je nestavíme jako závod na čas a zásahy. Postavíme vám hřiště a příběh! Jak jej vyřešíte je na vás bez tlaku na pořadí ve startovní listině.
 
 
 ## Členství
