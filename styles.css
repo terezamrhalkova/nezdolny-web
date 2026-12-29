@@ -87,6 +87,7 @@ img{max-width:100%;display:block}
 .pillar .num{font-family:var(--font-mono);font-size:13px;color:var(--red-deep);margin-bottom:10px}
 .pillar h3{margin:0 0 10px}
 .pillar p{color:var(--stone);font-size:15px;max-width:none}
+.pillar p+p{margin-top:10px}
 
 /* O KLUBU */
 .about-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:start;margin-top:8px}
@@ -95,6 +96,7 @@ img{max-width:100%;display:block}
 .about-side ul{list-style:none}
 .about-side li{padding:10px 0;border-bottom:1px solid var(--border-card);font-size:14.5px;color:var(--ink);display:flex;gap:10px}
 .about-side li:last-child{border:0}
+.about-side li p{margin:0}
 .about-side li::before{content:"→";color:var(--red);flex:none}
 
 /* AKCE — dlaždice na hlavní stránce */

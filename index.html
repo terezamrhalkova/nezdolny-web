@@ -27,42 +27,9 @@ popis: "Nezdolný — střelecký klub postavený na důvěryhodnosti, komunitě
 
 <section id="o-klubu"><div class="wrap">
   <h2>O <span class="bar">klubu</span></h2>
-  <div class="about-grid">
-    <div>
-      <p class="lead">Nezdolný je civilní střelecký klub pro lidi, kteří chtějí růst — bezpečně, systematicky a s respektem k řemeslu.</p>
-      <p>Nesdružujeme se kolem zbraní, ale kolem dovedností, které jsou potřeba: klid pod tlakem, přesné rozhodování a odpovědnost za vlastní jednání. Tréninky vedou zkušení instruktoři a stavíme je tak, aby na sebe navazovaly — od základů bezpečné manipulace až po pokročilou taktiku a scénáře připravenosti.</p>
-      <p>Ať už jste nováček, nebo máte za sebou roky zkušeností, u nás najdete jasnou strukturu, otevřenou komunitu a prostor k tomu se posouvat vlastním tempem — bez zbytečného tlaku a bez militantního tónu.</p>
-    </div>
-    <div class="about-side">
-      <h3>Pro koho je klub</h3>
-      <ul>
-        <li>Nováčky, kteří chtějí začít bezpečně a od základů</li>
-        <li>Zkušené střelce, kteří chtějí prohlubovat taktické dovednosti</li>
-        <li>Zájemce o obrannou střelbu a přípravu na krizové situace</li>
-        <li>Každého, kdo hledá komunitu s respektem k bezpečnosti</li>
-      </ul>
-    </div>
-  </div>
-
-  <h3 style="margin-top:56px">Tři pilíře Nezdolného</h3>
-  <p class="lead">Vše, co v klubu děláme, stojí na třech pilířích. Určují, jak trénujeme, jak se k sobě chováme i jak přistupujeme k odpovědnosti za zbraň.</p>
-  <div class="pillars">
-    <div class="pillar">
-      <div class="num">01</div>
-      <h3>Důvěryhodnost</h3>
-      <p>Bezpečnost a transparentnost nejsou fráze, ale základ každého tréninku. Pracujeme s certifikovanými instruktory, jasnými pravidly a otevřenou komunikací — abyste nám mohli věřit stejně, jako my věříme vám.</p>
-    </div>
-    <div class="pillar">
-      <div class="num">02</div>
-      <h3>Komunita a vzdělávání</h3>
-      <p>Rosteme společně. Sdílíme zkušenosti mezi pokročilými střelci i úplnými začátečníky — dobrá dovednost vzniká z dobrého vedení a vzájemné podpory, ne z rivality.</p>
-    </div>
-    <div class="pillar">
-      <div class="num">03</div>
-      <h3>Připravenost a odpovědnost</h3>
-      <p>Trénujeme dovednosti, které mají smysl v reálném životě — obrannou střelbu, taktické rozhodování a klid v krizové situaci. S každou dovedností roste i odpovědnost, se kterou s ní zacházíme.</p>
-    </div>
-  </div>
+  <!-- Texty této sekce se upravují v souboru _texty/o-klubu.md -->
+  {% capture text %}{% include_relative _texty/o-klubu.md %}{% endcapture %}
+  {% include o-klubu.html text=text %}
 </div></section>
 
 <section id="tym"><div class="wrap">

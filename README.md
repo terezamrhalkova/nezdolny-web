@@ -1,4 +1,33 @@
-# Web Nezdolný — jak upravovat akce
+# Web Nezdolný — jak ho upravovat
+
+| Co chcete udělat | Kam kliknout |
+|---|---|
+| **Upravit texty O klubu** | [**Otevřít k úpravě**](https://github.com/terezamrhalkova/nezdolny-web/edit/main/_texty/o-klubu.md) ([postup](#upravit-texty-o-klubu)) |
+| Přidat nebo upravit akci | složka [`_akce`](_akce) ([postup](#přidat-novou-akci)) |
+| Upravit popis druhu akce | složka [`_druhy`](_druhy) ([postup](#upravit-obecné-informace-o-druhu-akce)) |
+| Přidat fotku | [postup](#přidat-fotku) |
+| Přidat člena týmu | [postup](#přidat-člena-do-sekce-tým) |
+
+## Upravit texty O klubu
+
+1. [Otevřete texty O klubu k úpravě](https://github.com/terezamrhalkova/nezdolny-web/edit/main/_texty/o-klubu.md). Je to soubor [`_texty/o-klubu.md`](_texty/o-klubu.md) a je v něm jen text, žádný kód.
+2. Přepište, co potřebujete. V záložce **Preview** uvidíte text přehledně, vzhled webu se doplní až po uložení.
+3. Klikněte na **Commit changes**. Za pár minut je změna na webu.
+
+| V souboru | Na webu |
+|---|---|
+| Text úplně nahoře | Úvod, první odstavec je větším písmem |
+| `## Pro koho je klub` a řádky s `- ` | Rámeček se seznamem vpravo |
+| `## Tři pilíře Nezdolného` | Nadpis a text nad pilíři |
+| `### Důvěryhodnost` a text pod ním | Jeden pilíř, číslo se doplní samo |
+
+- **Nadpisy** můžete přepsat, jen nechte na začátku řádku `## ` nebo `### ` i s mezerou.
+- **Nový odstavec** oddělte prázdným řádkem.
+- **Další bod seznamu** napište na nový řádek a začněte ho `- `.
+- **Další pilíř** přidáte novým nadpisem `### ` a textem pod ním, odeberete ho smazáním obojího.
+- **Tučné písmo** je `**text**`, **odkaz** je `[text](https://adresa.cz)`.
+
+## Akce
 
 Každá akce je jeden krátký soubor ve složce [`_akce`](_akce). Kalendář na úvodní stránce, kalendář u druhu akce i karta akce se z něj vytvoří samy. Změna se na webu objeví zhruba do pár minut po uložení.
 
@@ -102,7 +131,7 @@ Jméno a fotku zveřejňujte jen se souhlasem dané osoby.
 
 ## Ostatní texty
 
-O klubu a Kontakt jsou v souboru [`index.html`](index.html).
+Kontakt a texty nad úvodní fotkou jsou v souboru [`index.html`](index.html).
 
 ## Když se změna neprojeví
 
