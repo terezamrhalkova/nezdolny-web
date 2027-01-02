@@ -1,3 +1,16 @@
 - Pavel Mrhálek
+- Jan Mach
 - Dušan Vaverka
 - Jiří Uvízl
+- David Němec
+- Ondra Nepožítek
+- Tomáš Mastík
+- Fanda Moupic
+- Jan Zemčík
+- David Chaloupka
+- Jan Čierný
+- Luděk Lenc
+- Matyáš Benešovský
+- Jakum Melichar
+- Robin Komorka
+- Vlastik Kubíček
