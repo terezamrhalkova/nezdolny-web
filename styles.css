@@ -94,7 +94,7 @@ img{max-width:100%;display:block}
 /* O KLUBU */
 .about-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:start;margin-top:8px}
 .about-grid p{color:var(--muted);margin-bottom:16px}
-.about-side{background:var(--card);border:1px solid var(--border-card);border-radius:var(--radius-lg);padding:24px}
+.about-side{scroll-margin-top:calc(var(--nav-h) + 24px);background:var(--card);border:1px solid var(--border-card);border-radius:var(--radius-lg);padding:24px}
 .about-side ul{list-style:none}
 .about-side li{padding:10px 0;border-bottom:1px solid var(--border-card);font-size:14.5px;color:var(--ink);display:flex;gap:10px}
 .about-side li:last-child{border:0}
@@ -131,13 +131,16 @@ img{max-width:100%;display:block}
 .photo-frame small{font-size:12px;color:var(--stone);max-width:26ch;text-align:center}
 
 /* TYM */
-.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:8px}
-.team-card{display:flex;align-items:center;gap:16px;background:var(--card);border:1px solid var(--border-card);border-radius:var(--radius-lg);padding:18px 20px}
-.team-photo{width:72px;height:72px;flex:none;border-radius:50%;overflow:hidden;border:2px dashed var(--border-card);background:var(--card-2);display:flex;align-items:center;justify-content:center;color:var(--stone)}
-.team-photo span{font-family:var(--font-head);text-transform:uppercase;letter-spacing:.04em;font-size:10px}
-.team-photo img{width:100%;height:100%;object-fit:cover;border-radius:50%}
-.team-info .name{font-family:var(--font-head);text-transform:uppercase;letter-spacing:.02em;font-size:15px;color:var(--ink)}
-.team-info .role{font-size:13px;color:var(--stone);margin-top:3px}
+.team-row{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:stretch;margin-top:24px}
+.team-photo{width:100%;height:auto;align-self:start;border-radius:var(--radius-lg);margin:0}
+img.team-photo{box-shadow:var(--shadow)}
+div.team-photo{aspect-ratio:4/3}
+.team-box{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--border-card);border-radius:var(--radius-lg);padding:30px 34px;text-align:center}
+.team-names{list-style:none;margin:auto 0;font-family:var(--font-head);text-transform:uppercase;letter-spacing:.03em;font-size:clamp(16px,1.65vw,21px);line-height:2.05;color:var(--ink)}
+.team-names li{display:inline;white-space:nowrap}
+.team-names li:not(:last-child)::after{content:"\00a0·";color:var(--red);font-weight:700}
+.team-names:not(:has(li)){display:none}
+.team-join{margin-top:auto;padding-top:20px;border-top:1px solid var(--border-card)}
 
 /* KALENDAR */
 .cal-list{margin-top:8px;border:1px solid var(--border-card);border-radius:var(--radius-lg);overflow:hidden;background:var(--card)}
@@ -180,7 +183,9 @@ footer .fbrand{font-family:var(--font-head);text-transform:uppercase;letter-spac
   .contact-card .line a,.contact-card .line span{min-width:0;overflow-wrap:anywhere}
   .about-text p{text-align:left} /* na úzkém displeji by zarovnání do bloku dělalo velké mezery */
   .event-tiles,.event-tiles-2{grid-template-columns:1fr}
-  .team-grid{grid-template-columns:1fr}
+  .team-row{grid-template-columns:1fr;gap:22px}
+  .team-box{padding:24px 20px}
+  .team-names{font-size:18px;line-height:1.9;margin:0 0 20px}
   .cal-row,.cal-row-druh{grid-template-columns:1fr;gap:6px}
   .cal-row .btn,.cal-row .cal-soon{justify-self:start;margin-top:4px}
   .contact-grid{grid-template-columns:1fr}

@@ -1,0 +1,29 @@
+{%- comment -%}
+  Sekce Tým: společná fotka tym-foto.jpg (stačí ji nahrát, přípona může být i jpeg nebo png) a jména z _texty/tym.md, každé na svém řádku.
+{%- endcomment -%}
+{%- assign foto = nil -%}
+{%- for f in site.static_files -%}
+  {%- assign nazev = f.path | downcase -%}
+  {%- if nazev == "/tym-foto.jpg" or nazev == "/tym-foto.jpeg" or nazev == "/tym-foto.png" -%}{%- assign foto = f.path | remove_first: "/" -%}{%- endif -%}
+{%- endfor -%}
+  <div class="team-row">
+{%- if foto %}
+  <img class="team-photo" src="{{ foto }}" alt="Společná fotka týmu klubu Nezdolný">
+{%- else %}
+  <div class="photo-frame team-photo"><span>Společná fotka týmu</span><small>Doplní se později</small></div>
+{%- endif %}
+  <div class="team-box">
+  <ul class="team-names">
+  {%- assign radky = include.text | newline_to_br | replace: "·", "<br />" | replace: ",", "<br />" | split: "<br />" -%}
+  {%- for radek in radky -%}
+    {%- assign jmeno = radek | strip -%}
+    {%- assign zacatek = jmeno | slice: 0, 2 -%}
+    {%- if zacatek == "- " or zacatek == "* " -%}{%- assign jmeno = jmeno | remove_first: zacatek | strip -%}{%- endif -%}
+    {%- if jmeno != "" and jmeno != "-" %}
+    <li>{{ jmeno | escape }}</li>
+    {%- endif -%}
+  {%- endfor %}
+  </ul>
+  <p class="team-join"><a href="#clenstvi" class="btn btn-ghost btn-sm">Jak se stát členem</a></p>
+  </div>
+  </div>

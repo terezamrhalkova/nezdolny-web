@@ -6,7 +6,7 @@
 | Přidat nebo upravit akci | složka [`_akce`](_akce) ([postup](#přidat-novou-akci)) |
 | Upravit popis druhu akce | složka [`_druhy`](_druhy) ([postup](#upravit-obecné-informace-o-druhu-akce)) |
 | Přidat fotku | [postup](#přidat-fotku) |
-| Přidat člena týmu | [postup](#přidat-člena-do-sekce-tým) |
+| **Upravit jména v týmu** | [**Otevřít k úpravě**](https://github.com/terezamrhalkova/nezdolny-web/edit/main/_texty/tym.md) ([postup a společná fotka](#upravit-sekci-tým)) |
 
 ## Upravit texty O klubu
 
@@ -93,7 +93,7 @@ Nahráním se fotka jen uloží na GitHub. Aby se na webu ukázala, je potřeba 
 |---|---|
 | Karta konkrétní akce | Soubor akce ve složce [`_akce`](_akce), řádek `foto: r-day-jaro.jpg` |
 | Stránka druhu akce | Soubor ve složce [`_druhy`](_druhy), řádek `foto: r-day.jpg` |
-| Tým | V [`index.html`](index.html) u daného člena přepište `<span>Foto</span>` na `<img src="jana.jpg" alt="Jana Nováková">` |
+| Tým | Nic nepřepisujte, jen nahrajte společnou fotku pod názvem `tym-foto.jpg` |
 | Velká fotka na úvodní stránce | Nic nepřepisujte, jen nahrajte novou fotku pod stejným názvem `hero-foto.jpg` |
 
 Na co si dát pozor:
@@ -104,30 +104,21 @@ Na co si dát pozor:
 - **Ořez:** fotky u akcí se na počítači ořezávají na široký pruh. Nejlépe vyjde snímek na šířku s hlavním motivem uprostřed.
 - **Soukromí:** repozitář je veřejný, fotku tedy uvidí kdokoli hned po nahrání.
 
-## Přidat člena do sekce Tým
+## Upravit sekci Tým
 
-Členové týmu jsou v souboru [`index.html`](index.html). Každý člen je jeden blok, který začíná `<div class="team-card">`.
+**Jména**
 
-1. Pokud máte fotku, nejdřív ji nahrajte ([postup](#přidat-fotku)). Nejlépe vyjde čtvercová s obličejem uprostřed, na webu se ořízne do kruhu.
-2. Otevřete [`index.html`](index.html), klikněte na tužku a najděte `id="tym"` (Ctrl + F, na Macu Cmd + F).
-3. **První tři členové:** v připravených blocích jen přepište `Jméno Příjmení` a `Role v klubu`.
-4. **Další člen:** zkopírujte celý tento blok a vložte ho hned za poslední blok člena, tedy před `</div>`, za kterým následuje `</div></section>`:
+1. [Otevřete seznam jmen k úpravě](https://github.com/terezamrhalkova/nezdolny-web/edit/main/_texty/tym.md). Je to soubor [`_texty/tym.md`](_texty/tym.md).
+2. Napište každé jméno na vlastní řádek a začněte ho `- `. Na webu se jména vypíšou za sebou a tečky mezi nimi se doplní samy. Tlačítko „Jak se stát členem“ pod jmény vede na rámeček Členství v sekci O klubu. Pořadí na webu odpovídá pořadí v souboru. Člena odeberete smazáním jeho řádku.
+3. Klikněte na **Commit changes**.
 
-```html
-    <div class="team-card">
-      <div class="team-photo"><img src="jana.jpg" alt="Jana Nováková"></div>
-      <div class="team-info">
-        <div class="name">Jana Nováková</div>
-        <div class="role">Instruktorka</div>
-      </div>
-    </div>
-```
+**Společná fotka**
 
-5. Přepište název fotky, jméno (je tam dvakrát) a roli a dejte **Commit changes**.
+1. Fotku pojmenujte `tym-foto.jpg`. Na webu je vidět celá, neořezává se, na počítači vlevo vedle jmen. Nejlépe vyjde na výšku nebo čtvercová, široká kolem 1200 px.
+2. [Nahrajte ji](https://github.com/terezamrhalkova/nezdolny-web/upload/main) a dejte **Commit changes**. Na webu se objeví sama, nic dalšího upravovat nemusíte.
+3. Novou fotku později nahrajte pod úplně stejným názvem, nahradí tu starou.
 
-Když fotku nemáte, použijte místo `<img …>` text `<span>Foto</span>` a na webu bude prázdný kroužek. Člena odeberete smazáním celého jeho bloku. Pořadí na webu odpovídá pořadí bloků v souboru.
-
-Jméno a fotku zveřejňujte jen se souhlasem dané osoby.
+Jména a fotku zveřejňujte jen se souhlasem lidí, kterých se týkají.
 
 ## Ostatní texty
 

@@ -35,30 +35,9 @@ popis: "Střelecký spolek Nezdolný — dynamické střelecké scénáře a př
 <section id="tym"><div class="wrap">
   <h2><span class="bar">Tým</span></h2>
   <p class="lead">Naše akce pro vás připravují</p>
-  <!-- Postup na přidání člena týmu je v README.md -->
-  <div class="team-grid">
-    <div class="team-card">
-      <div class="team-photo"><span>Foto</span></div>
-      <div class="team-info">
-        <div class="name">Jméno Příjmení</div>
-        <div class="role">Role v klubu</div>
-      </div>
-    </div>
-    <div class="team-card">
-      <div class="team-photo"><span>Foto</span></div>
-      <div class="team-info">
-        <div class="name">Jméno Příjmení</div>
-        <div class="role">Role v klubu</div>
-      </div>
-    </div>
-    <div class="team-card">
-      <div class="team-photo"><span>Foto</span></div>
-      <div class="team-info">
-        <div class="name">Jméno Příjmení</div>
-        <div class="role">Role v klubu</div>
-      </div>
-    </div>
-  </div>
+  <!-- Jména se upravují v souboru _texty/tym.md, fotka je tym-foto.jpg -->
+  {% capture text %}{% include_relative _texty/tym.md %}{% endcapture %}
+  {% include tym.html text=text %}
 </div></section>
 
 <section id="kontakt" style="border-bottom:0"><div class="wrap">

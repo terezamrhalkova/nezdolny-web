@@ -9,7 +9,7 @@
     {%- if casti[1] and casti[1] contains '</h2>' -%}{%- unless casti[1] contains '<h3' -%}
     {%- assign dalsi = 2 -%}
     {%- assign dil = casti[1] | split: '</h2>' %}
-    <div class="about-side">
+    <div class="about-side" id="clenstvi">
       <h3>{{ dil[0] | prepend: '<h2' | strip_html }}</h3>
       {{ dil[1] | replace: '<li>', '<li><div>' | replace: '</li>', '</div></li>' }}
     </div>
