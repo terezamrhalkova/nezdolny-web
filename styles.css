@@ -164,7 +164,8 @@ div.team-photo{aspect-ratio:4/3}
 .contact-card .line:last-child{border:0}
 .contact-card .line b{font-family:var(--font-head);text-transform:uppercase;letter-spacing:.04em;font-size:12px;color:var(--stone);width:90px;flex:none}
 .social-row{display:flex;gap:10px;margin-top:16px}
-.social-row a{border:1px solid var(--red-deep);color:var(--red-deep);border-radius:100px;padding:8px 18px;font-size:13px;font-weight:600;text-decoration:none;font-family:var(--font-head);text-transform:uppercase;letter-spacing:.04em}
+.social-row a{display:flex;align-items:center;justify-content:center;width:46px;height:46px;border:1px solid var(--red-deep);color:var(--red-deep);border-radius:50%}
+.social-row svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .social-row a:hover{background:rgba(122,0,0,.1)}
 
 footer{padding:40px 0;text-align:center;color:var(--cream);font-size:13px;background:var(--coyote-deep)}
